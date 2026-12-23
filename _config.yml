@@ -82,15 +82,15 @@ analytics:
 author:
   name             : "Benjamin Dubois-Taine"
   avatar           : "pic1.png"
-  bio              : "Inria, \nSIERRA team, \nParis \nbenjamin.paul-dubois-taine@inria.fr"
-  location         : "Paris, France"
+  bio              : "EDF R&D\nbenjamin.dubois-taine@edf.fr"
+  location         :
   employer         : 
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=IbN-jeoAAAAJ&hl=en"
-  email            : "benj.duboistaine@gmail.com"
+  email            :
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   github           : "bpauld"
-  linkedin         :
+  linkedin         : "benjamin-dubois-taine-727402126"
 
 
 # Reading Files
